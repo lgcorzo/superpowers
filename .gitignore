@@ -17,3 +17,6 @@ __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
+.code-review-graph/
+graphify-out/
+*.log
